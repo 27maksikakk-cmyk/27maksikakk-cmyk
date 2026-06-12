@@ -1,16 +1,59 @@
-## Hi there 👋
+<h1 align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Montserrat&weight=900&size=32&duration=2000&pause=400&color=00FFFF&center=true&vCenter=true&width=500&lines=27maksikakk-cmyk;CMYK_MODE;TETRIS_7x" />
+</h1>
 
-<!--
-**27maksikakk-cmyk/27maksikakk-cmyk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://img.shields.io/badge/C-CYAN-00FFFF?style=for-the-badge&logo=adobe" />
+  <img src="https://img.shields.io/badge/M-MAGENTA-FF00FF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Y-YELLOW-FFFF00?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/K-BLACK-000000?style=for-the-badge" />
+</p>
 
-Here are some ideas to get you started:
+```text
+╔═════════════════════════════════════════════════════════════════════════════╗
+║  ██████╗███╗   ███╗██╗   ██╗██╗  ██╗     ██████╗██╗   ██╗██╗███╗   ███╗██╗   ║
+║ ██╔════╝████╗ ████║██║   ██║██║ ██╔╝    ██╔════╝██║   ██║██║████╗ ████║██║   ║
+║ ██║     ██╔████╔██║██║   ██║█████╔╝     ██║     ██║   ██║██║██╔████╔██║██║   ║
+║ ██║     ██║╚██╔╝██║██║   ██║██╔═██╗     ██║     ██║   ██║██║██║╚██╔╝██║██║   ║
+║ ╚██████╗██║ ╚═╝ ██║╚██████╔╝██║  ██╗    ╚██████╗╚██████╔╝██║██║ ╚═╝ ██║██║   ║
+║  ╚═════╝╚═╝     ╚═╝ ╚═════╝ ╚═╝  ╚═╝     ╚═════╝ ╚═════╝ ╚═╝╚═╝     ╚═╝╚═╝   ║
+╚═════════════════════════════════════════════════════════════════════════════╝
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+┌─────────────────────────────────────────────────────────────────────────────┐
+│  [🖨️] PRINT MODE: CMYK                                                        │
+│  ═══════════════════════════════════════════════════════════════════════    │
+│  • Developer   : 27maksikakk-cmyk                                           │
+│  • Kernel      : tetris-engine/7.0                                          │
+│  • Uptime      : 8,124 hours                                                │
+│  • Repos       : 53                                                         │
+│  • Stars       : 712                                                        │
+│  • Languages   : Python, Go, Rust, C#, JS, TS, Java                         │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│  [🎮] TETRIS_7x PROJECT                                                      │
+│  ═══════════════════════════════════════════════════════════════════════    │
+│  • Classic tetromino shapes (I, O, T, L, J, S, Z)                          │
+│  • Next piece preview, score, level, lines cleared                         │
+│  • Keyboard controls (← → ↓ ↑, space, p)                                   │
+│  • Sound effects & music (optional)                                        │
+│  • High score storage (localStorage/file)                                  │
+│  • 7 languages – same gameplay, different stacks                           │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│  [🎨] LANGUAGE_SPLIT                                                         │
+│  ═══════════════════════════════════════════════════════════════════════    │
+│  Python     ████████████████████░░░░░░░░  74%                               │
+│  Go         ████████████████░░░░░░░░░░░░  55%                               │
+│  Rust       ██████████████░░░░░░░░░░░░░░  48%                               │
+│  TypeScript ██████████░░░░░░░░░░░░░░░░░░  35%                               │
+│  Java       ████████░░░░░░░░░░░░░░░░░░░░  28%                               │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+╔═════════════════════════════════════════════════════════════════════════════╗
+║  📡 CONTACT                                                                 ║
+║  ═══════════════════════════════════════════════════════════════════════    ║
+║  Telegram  : @maksik27cmyk                                                 ║
+║  GitHub    : github.com/27maksikakk-cmyk                                   ║
+╚═════════════════════════════════════════════════════════════════════════════╝
